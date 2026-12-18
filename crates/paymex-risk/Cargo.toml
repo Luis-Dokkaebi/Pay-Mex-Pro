@@ -1,0 +1,13 @@
+[package]
+name = "paymex-risk"
+description = "Motor de riesgo en modo simulación: límites, datos stale, kill-switch y VaR histórico."
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+paymex-money = { path = "../paymex-money" }
+
+[lints]
+workspace = true

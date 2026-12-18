@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["crates/paymex-money", "crates/paymex-ledger", "crates/paymex-risk"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "UNLICENSED"
+publish = false
+rust-version = "1.75"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"

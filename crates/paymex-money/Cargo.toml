@@ -1,0 +1,10 @@
+[package]
+name = "paymex-money"
+description = "Cantidades monetarias exactas en unidades mínimas (sin f64)."
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true

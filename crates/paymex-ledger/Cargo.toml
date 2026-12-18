@@ -1,0 +1,14 @@
+[package]
+name = "paymex-ledger"
+description = "Libro de doble entrada segregado por entidad, idempotente y con bitácora encadenada."
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+paymex-money = { path = "../paymex-money" }
+sha2 = "0.10"
+
+[lints]
+workspace = true
